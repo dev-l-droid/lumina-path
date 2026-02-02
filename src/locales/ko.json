@@ -1,0 +1,27 @@
+{
+  "nav": {
+    "tarot": "타로",
+    "fortuneCookie": "포춘 쿠키",
+    "privacy": "개인정보처리방침",
+    "terms": "이용약관"
+  },
+  "home": {
+    "welcome": "Lumina Path에 오신 것을 환영합니다",
+    "subtitle": "Lumina Path의 글로벌 운세 서비스를 통해 당신의 길을 찾아보세요.",
+    "tarotDesc": "카드를 통해 당신의 미래에 숨겨진 비밀을 밝혀보세요.",
+    "fortuneCookieDesc": "당신의 하루를 위한 커다란 메시지가 담긴 작은 선물입니다."
+  },
+  "footer": {
+    "contact": "문의",
+    "disclaimer": "제공되는 정보는 참고용일 뿐이며, 최종 판단은 본인에게 있습니다.",
+    "copyright": "© 2026 Lumina Path. All rights reserved."
+  },
+  "legal": {
+    "privacyContent": "본 정책은 Lumina Path의 개인정보 처리 방침을 설명합니다. 당사는 사용자의 개인정보를 소중히 다루며 관련 법규를 준수합니다.",
+    "termsContent": "Lumina Path 서비스 이용에 관한 약관입니다. 서비스를 이용함으로써 본 약관에 동의하게 됩니다."
+  },
+  "common": {
+    "brand": "Lumina Path",
+    "comingSoon": "준비 중..."
+  }
+}

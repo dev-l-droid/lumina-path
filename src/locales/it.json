@@ -1,0 +1,16 @@
+{
+  "nav": {
+    "tarot": "Tarocchi",
+    "fortuneCookie": "Biscotto della Fortuna"
+  },
+  "home": {
+    "welcome": "Benvenuti su Lumina Path",
+    "subtitle": "Scopri il tuo cammino con i servizi di divinazione globale di Lumina Path.",
+    "tarotDesc": "Svela i segreti del tuo futuro attraverso le carte.",
+    "fortuneCookieDesc": "Un piccolo pensiero con un grande messaggio per la tua giornata."
+  },
+  "common": {
+    "brand": "Lumina Path",
+    "comingSoon": "Prossimamente..."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "nav": {
+    "tarot": "टैरो",
+    "fortuneCookie": "फॉर्च्यून कुकी"
+  },
+  "home": {
+    "welcome": "Lumina Path में आपका स्वागत है",
+    "subtitle": "Lumina Path की वैश्विक भाग्य सेवाओं के साथ अपना रास्ता खोजें।",
+    "tarotDesc": "कार्डों के माध्यम से अपने भविष्य के रहस्यों को उजागर करें।",
+    "fortuneCookieDesc": "आपके दिन के लिए एक बड़े संदेश के साथ एक छोटा सा उपहार।"
+  },
+  "common": {
+    "brand": "Lumina Path",
+    "comingSoon": "जल्द ही आ रहा है..."
+  }
+}

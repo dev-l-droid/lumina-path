@@ -1,0 +1,16 @@
+{
+  "nav": {
+    "tarot": "Tarot",
+    "fortuneCookie": "Biscuit Chinois"
+  },
+  "home": {
+    "welcome": "Bienvenue sur Lumina Path",
+    "subtitle": "Découvrez votre chemin grâce aux services de voyance mondiaux de Lumina Path.",
+    "tarotDesc": "Dévoilez les secrets de votre avenir grâce aux cartes.",
+    "fortuneCookieDesc": "Une petite attention avec un grand message pour votre journée."
+  },
+  "common": {
+    "brand": "Lumina Path",
+    "comingSoon": "Bientôt disponible..."
+  }
+}

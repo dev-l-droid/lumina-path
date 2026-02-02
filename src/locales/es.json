@@ -1,0 +1,16 @@
+{
+  "nav": {
+    "tarot": "Tarot",
+    "fortuneCookie": "Galleta de la Fortuna"
+  },
+  "home": {
+    "welcome": "Bienvenido a Lumina Path",
+    "subtitle": "Descubre tu camino con los servicios de fortuna global de Lumina Path.",
+    "tarotDesc": "Desvela los secretos de tu futuro a través de las cartas.",
+    "fortuneCookieDesc": "Un pequeño detalle con un gran mensaje para tu día."
+  },
+  "common": {
+    "brand": "Lumina Path",
+    "comingSoon": "Próximamente..."
+  }
+}

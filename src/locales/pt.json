@@ -1,0 +1,16 @@
+{
+  "nav": {
+    "tarot": "Tarô",
+    "fortuneCookie": "Biscoito da Sorte"
+  },
+  "home": {
+    "welcome": "Bem-vindo ao Lumina Path",
+    "subtitle": "Descubra o seu caminho com os serviços globais de adivinhação da Lumina Path.",
+    "tarotDesc": "Revele os segredos do seu futuro através das cartas.",
+    "fortuneCookieDesc": "Um pequeno agrado com uma grande mensagem para o seu dia."
+  },
+  "common": {
+    "brand": "Lumina Path",
+    "comingSoon": "Em breve..."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "nav": {
+    "tarot": "تاروت",
+    "fortuneCookie": "كعكة الحظ"
+  },
+  "home": {
+    "welcome": "مرحبًا بكم في Lumina Path",
+    "subtitle": "اكتشف مسارك مع خدمات التنبؤ العالمية من Lumina Path.",
+    "tarotDesc": "اكشف عن أسرار مستقبلك من خلال البطاقات.",
+    "fortuneCookieDesc": "هدية صغيرة تحمل رسالة كبيرة ليومك."
+  },
+  "common": {
+    "brand": "Lumina Path",
+    "comingSoon": "قريبًا..."
+  }
+}

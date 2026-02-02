@@ -1,0 +1,16 @@
+{
+  "nav": {
+    "tarot": "Tarot",
+    "fortuneCookie": "Glückskeks"
+  },
+  "home": {
+    "welcome": "Willkommen bei Lumina Path",
+    "subtitle": "Entdecken Sie Ihren Weg mit den globalen Wahrsagediensten von Lumina Path.",
+    "tarotDesc": "Enthüllen Sie die Geheimnisse Ihrer Zukunft durch die Karten.",
+    "fortuneCookieDesc": "Eine kleine Aufmerksamkeit mit einer großen Botschaft für Ihren Tag."
+  },
+  "common": {
+    "brand": "Lumina Path",
+    "comingSoon": "Demnächst verfügbar..."
+  }
+}

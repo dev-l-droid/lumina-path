@@ -1,0 +1,16 @@
+{
+  "nav": {
+    "tarot": "塔羅牌",
+    "fortuneCookie": "幸運餅乾"
+  },
+  "home": {
+    "welcome": "歡迎來到 Lumina Path",
+    "subtitle": "通過 Lumina Path 的全球占卜服務探索您的道路。",
+    "tarotDesc": "通過卡牌揭示您未來的秘密。",
+    "fortuneCookieDesc": "一份為您的一天帶來重大信息的小禮物。"
+  },
+  "common": {
+    "brand": "Lumina Path",
+    "comingSoon": "敬請期待..."
+  }
+}

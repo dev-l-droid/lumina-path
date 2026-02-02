@@ -1,0 +1,16 @@
+{
+  "nav": {
+    "tarot": "Tarot",
+    "fortuneCookie": "Bánh May Mắn"
+  },
+  "home": {
+    "welcome": "Chào mừng bạn đến với Lumina Path",
+    "subtitle": "Khám phá con đường của bạn với các dịch vụ bói toán toàn cầu của Lumina Path.",
+    "tarotDesc": "Tiết lộ những bí mật về tương lai của bạn thông qua những lá bài.",
+    "fortuneCookieDesc": "Một món quà nhỏ mang theo thông điệp lớn cho ngày của bạn."
+  },
+  "common": {
+    "brand": "Lumina Path",
+    "comingSoon": "Sắp ra mắt..."
+  }
+}

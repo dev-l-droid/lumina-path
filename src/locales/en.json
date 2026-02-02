@@ -1,0 +1,27 @@
+{
+  "nav": {
+    "tarot": "Tarot",
+    "fortuneCookie": "Fortune Cookie",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  },
+  "home": {
+    "welcome": "Welcome to Lumina Path",
+    "subtitle": "Discover your path with Lumina Path's global fortune services.",
+    "tarotDesc": "Unveil the secrets of your future through the cards.",
+    "fortuneCookieDesc": "A small treat with a big message for your day."
+  },
+  "footer": {
+    "contact": "Contact",
+    "disclaimer": "The information provided is for reference only. The final decision is yours.",
+    "copyright": "© 2026 Lumina Path. All rights reserved."
+  },
+  "legal": {
+    "privacyContent": "This policy explains how Lumina Path handles your personal information. We value your privacy and comply with relevant regulations.",
+    "termsContent": "These are the terms for using Lumina Path services. By using our services, you agree to these terms."
+  },
+  "common": {
+    "brand": "Lumina Path",
+    "comingSoon": "Coming Soon..."
+  }
+}
